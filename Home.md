@@ -22,6 +22,7 @@ Whether you are new to the field or looking to deepen your expertise, this repos
 
 ## Books:
 [Machine Learning: A Probabilistic Perspective](https://raw.githubusercontent.com/kerasking/book-1/master/ML%20Machine%20Learning-A%20Probabilistic%20Perspective.pdf)
+
 [Understanding Machine Learning: From Theory to AlgorithmsUnderstanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf)
 
 ## Articles:
