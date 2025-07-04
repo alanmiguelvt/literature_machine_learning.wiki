@@ -28,4 +28,4 @@ Whether you are new to the field or looking to deepen your expertise, this repos
 ## Articles:
 [Machine Learning and Cosmology](https://arxiv.org/pdf/2203.08056)
 
-[Neural Networks and Deep Learning](http://ndl.ethernet.edu.et/bitstream/123456789/88552/1/2018_Book_NeuralNetworksAndDeepLearning.pdf))
+[Neural Networks and Deep Learning](http://ndl.ethernet.edu.et/bitstream/123456789/88552/1/2018_Book_NeuralNetworksAndDeepLearning.pdf)
