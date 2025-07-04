@@ -19,3 +19,6 @@ This repository is intended to serve as a comprehensive resource hub for researc
 The repository is organized by topic and resource type, with special sections dedicated to open-source code implementations, benchmark datasets, and tutorials that facilitate hands-on learning and experimentation.
 
 Whether you are new to the field or looking to deepen your expertise, this repository aims to support your exploration of how machine learning is transforming modern physics and the study of the universe.
+
+## Books:
+[Machine Learning: A Probabilistic Perspective](https://raw.githubusercontent.com/kerasking/book-1/master/ML%20Machine%20Learning-A%20Probabilistic%20Perspective.pdf)
